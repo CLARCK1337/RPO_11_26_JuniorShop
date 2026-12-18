@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{4d8f5319-2ed3-4b11-aa19-cfafe8885dd1}</UniqueIdentifier>
+      <Extensions>cpp;c;cc;cxx;c++;cppm;ixx;def;odl;idl;hpj;bat;asm;asmx</Extensions>
+    </Filter>
+    <Filter Include="Header Files">
+      <UniqueIdentifier>{a2a7973c-44e3-4fa3-bb1c-38ad7c2fea5c}</UniqueIdentifier>
+      <Extensions>h;hh;hpp;hxx;h++;hm;inl;inc;ipp;xsd</Extensions>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="Main.cpp"><Filter>Source Files</Filter></ClCompile>
+    <ClCompile Include="ServiceFunctions.cpp"><Filter>Source Files</Filter></ClCompile>
+    <ClCompile Include="Shop.cpp"><Filter>Source Files</Filter></ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="ServiceFunctions.hpp"><Filter>Header Files</Filter></ClInclude>
+    <ClInclude Include="Shop.hpp"><Filter>Header Files</Filter></ClInclude>
+  </ItemGroup>
+</Project>
