@@ -144,12 +144,6 @@
   </ItemDefinitionGroup>
   <ItemGroup>
     <ClCompile Include="Main.cpp" />
-    <ClCompile Include="ServiceFunctions.cpp" />
-    <ClCompile Include="Shop.cpp" />
-  </ItemGroup>
-  <ItemGroup>
-    <ClInclude Include="ServiceFunctions.hpp" />
-    <ClInclude Include="Shop.hpp" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
   <ImportGroup Label="ExtensionTargets">
